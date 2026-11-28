@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "label": "Save changes",
+      "kind": "rectangle",
+      "rgb": [99, 219, 176],
+      "tolerance": 12,
+      "region": {"left": 0.37, "top": 0.54, "right": 0.94, "bottom": 0.86},
+      "min_width": 0.14,
+      "min_height": 0.045,
+      "min_aspect": 2.4,
+      "min_fill": 0.7
+    },
+    {
+      "label": "Settings rail",
+      "kind": "border",
+      "rgb": [79, 143, 239],
+      "tolerance": 10,
+      "region": {"left": 0.34, "top": 0.19, "right": 0.48, "bottom": 0.72},
+      "orientation": "vertical",
+      "max_thickness": 0.02,
+      "min_span": 0.16,
+      "min_coverage": 0.85
+    }
+  ]
+}

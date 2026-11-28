@@ -85,7 +85,7 @@ python -m ruff check src tests scripts examples
 
 ## License
 
-[MIT](LICENSE)
+Released under the [MIT license](LICENSE)
 
 ## Credit
 
